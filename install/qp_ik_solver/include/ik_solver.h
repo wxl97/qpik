@@ -1,0 +1,1 @@
+/home/xinlong/qpik/src/qp_ik_solver/include/ik_solver.h

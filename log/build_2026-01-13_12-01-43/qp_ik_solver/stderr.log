@@ -1,0 +1,26 @@
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:2[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:[m[K In constructor ‘[01m[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&, double)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:73:19:[m[K [01;35m[Kwarning: [m[K‘[01m[KQpIkSolver::home_config_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   73 |     KDL::JntArray [01;35m[Khome_config_[m[K;
+      |                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:70:12:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kdouble QpIkSolver::max_reach_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   70 |     double [01;35m[Kmax_reach_[m[K;
+      |            [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:11:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   11 | [01;35m[KQpIkSolver[m[K::QpIkSolver(const KDL::Chain& chain,
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:[m[K In member function ‘[01m[Kvoid RmKdlIKSolver::computeManipulabilityGradient(const KDL::JntArray&, double, KDL::JntArray&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:167:88:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcurrent_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  167 | void RmKdlIKSolver::computeManipulabilityGradient(const KDL::JntArray& q, [01;35m[Kconst double current_w[m[K, KDL::JntArray& grad) {
+      |                                                                           [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:[m[K In member function ‘[01m[Kbool RmKdlIKSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:225:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krows[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  225 |         int [01;35m[Krows[m[K = J_e.rows();   // should be 6
+      |             [01;35m[K^~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:13:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   13 | int main([01;35m[Kint argc[m[K, char** argv)
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:13:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   13 | int main(int argc, [01;35m[Kchar** argv[m[K)
+      |                    [01;35m[K~~~~~~~^~~~[m[K

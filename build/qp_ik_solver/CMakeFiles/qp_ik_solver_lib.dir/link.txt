@@ -1,0 +1,2 @@
+/usr/bin/ar qc libqp_ik_solver_lib.a CMakeFiles/qp_ik_solver_lib.dir/src/ik_solver.cpp.o CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o
+/usr/bin/ranlib libqp_ik_solver_lib.a

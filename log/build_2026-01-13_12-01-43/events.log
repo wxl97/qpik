@@ -1,0 +1,181 @@
+[0.000000] (-) TimerEvent: {}
+[0.000351] (qp_ik_solver) JobQueued: {'identifier': 'qp_ik_solver', 'dependencies': OrderedDict()}
+[0.000615] (qp_ik_solver) JobStarted: {'identifier': 'qp_ik_solver'}
+[0.005069] (qp_ik_solver) JobProgress: {'identifier': 'qp_ik_solver', 'progress': 'cmake'}
+[0.005106] (qp_ik_solver) Command: {'cmd': ['/usr/bin/cmake', '/home/xinlong/qpik/src/qp_ik_solver', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/xinlong/qpik/install/qp_ik_solver'], 'cwd': '/home/xinlong/qpik/build/qp_ik_solver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'xinlong'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/xinlong/qpik/install/qp_ik_solver/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xinlong'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/xinlong/qpik/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2134'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/xinlong/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xinlong/qpik/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xinlong'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib/x86_64-linux-gnu/pkgconfig:/home/xinlong/qpik/install/qp_ik_solver/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xinlong'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xinlong/qpik/install/qp_ik_solver/bin:/opt/ros/humble/bin:/home/xinlong/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/xinlong-Legion-Y7000P-IRX10:@/tmp/.ICE-unix/2134,unix/xinlong-Legion-Y7000P-IRX10:/tmp/.ICE-unix/2134'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bd000bd7_864e_495b_82f0_84e75b6c1fbf'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KKDVI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/xinlong/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xinlong/qpik/build/qp_ik_solver'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble')]), 'shell': False}
+[0.036276] (qp_ik_solver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.067585] (qp_ik_solver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.071218] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.100011] (-) TimerEvent: {}
+[0.116446] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.120034] (qp_ik_solver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.120173] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.120337] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.121690] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.169087] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.172575] (qp_ik_solver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.172642] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.172689] (qp_ik_solver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.173900] (qp_ik_solver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200068] (-) TimerEvent: {}
+[0.257286] (qp_ik_solver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.286980] (qp_ik_solver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.299124] (qp_ik_solver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.300198] (-) TimerEvent: {}
+[0.317970] (qp_ik_solver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.319991] (qp_ik_solver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.323499] (qp_ik_solver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.328726] (qp_ik_solver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.335365] (qp_ik_solver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.353601] (qp_ik_solver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.354739] (qp_ik_solver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.400315] (-) TimerEvent: {}
+[0.406444] (qp_ik_solver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.422190] (qp_ik_solver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.444553] (qp_ik_solver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.448171] (qp_ik_solver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.495857] (qp_ik_solver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.496180] (qp_ik_solver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.500447] (-) TimerEvent: {}
+[0.539518] (qp_ik_solver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.540500] (qp_ik_solver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.565986] (qp_ik_solver) StdoutLine: {'line': b'-- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)\n'}
+[0.567972] (qp_ik_solver) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.568497] (qp_ik_solver) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[0.568622] (qp_ik_solver) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.573820] (qp_ik_solver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.600570] (-) TimerEvent: {}
+[0.609790] (qp_ik_solver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.609908] (qp_ik_solver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/xinlong/qpik/src/qp_ik_solver/include>\n'}
+[0.609947] (qp_ik_solver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.610163] (qp_ik_solver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.610517] (qp_ik_solver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.610579] (qp_ik_solver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.610610] (qp_ik_solver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.611458] (qp_ik_solver) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.616086] (qp_ik_solver) StdoutLine: {'line': b'-- Generating done\n'}
+[0.617843] (qp_ik_solver) StdoutLine: {'line': b'-- Build files have been written to: /home/xinlong/qpik/build/qp_ik_solver\n'}
+[0.622538] (qp_ik_solver) CommandEnded: {'returncode': 0}
+[0.624121] (qp_ik_solver) JobProgress: {'identifier': 'qp_ik_solver', 'progress': 'build'}
+[0.624148] (qp_ik_solver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xinlong/qpik/build/qp_ik_solver', '--', '-j32', '-l32'], 'cwd': '/home/xinlong/qpik/build/qp_ik_solver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'xinlong'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/xinlong/qpik/install/qp_ik_solver/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xinlong'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/xinlong/qpik/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2134'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/xinlong/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xinlong/qpik/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xinlong'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib/x86_64-linux-gnu/pkgconfig:/home/xinlong/qpik/install/qp_ik_solver/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xinlong'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xinlong/qpik/install/qp_ik_solver/bin:/opt/ros/humble/bin:/home/xinlong/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/xinlong-Legion-Y7000P-IRX10:@/tmp/.ICE-unix/2134,unix/xinlong-Legion-Y7000P-IRX10:/tmp/.ICE-unix/2134'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bd000bd7_864e_495b_82f0_84e75b6c1fbf'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KKDVI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/xinlong/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xinlong/qpik/build/qp_ik_solver'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble')]), 'shell': False}
+[0.656309] (qp_ik_solver) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o\x1b[0m\n'}
+[0.657801] (qp_ik_solver) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/ik_solver.cpp.o\x1b[0m\n'}
+[0.700801] (-) TimerEvent: {}
+[0.801008] (-) TimerEvent: {}
+[0.901304] (-) TimerEvent: {}
+[1.001551] (-) TimerEvent: {}
+[1.101799] (-) TimerEvent: {}
+[1.202104] (-) TimerEvent: {}
+[1.207172] (qp_ik_solver) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:2\x1b[m\x1b[K:\n'}
+[1.207279] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.207313] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:73:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KQpIkSolver::home_config_\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.207341] (qp_ik_solver) StderrLine: {'line': b'   73 |     KDL::JntArray \x1b[01;35m\x1b[Khome_config_\x1b[m\x1b[K;\n'}
+[1.207367] (qp_ik_solver) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.207390] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:70:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kdouble QpIkSolver::max_reach_\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.207417] (qp_ik_solver) StderrLine: {'line': b'   70 |     double \x1b[01;35m\x1b[Kmax_reach_\x1b[m\x1b[K;\n'}
+[1.207441] (qp_ik_solver) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.207464] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:11:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.207493] (qp_ik_solver) StderrLine: {'line': b'   11 | \x1b[01;35m\x1b[KQpIkSolver\x1b[m\x1b[K::QpIkSolver(const KDL::Chain& chain,\n'}
+[1.207517] (qp_ik_solver) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.250499] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid RmKdlIKSolver::computeManipulabilityGradient(const KDL::JntArray&, double, KDL::JntArray&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.250617] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:167:88:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kcurrent_w\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.250652] (qp_ik_solver) StderrLine: {'line': b'  167 | void RmKdlIKSolver::computeManipulabilityGradient(const KDL::JntArray& q, \x1b[01;35m\x1b[Kconst double current_w\x1b[m\x1b[K, KDL::JntArray& grad) {\n'}
+[1.250678] (qp_ik_solver) StderrLine: {'line': b'      |                                                                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~\x1b[m\x1b[K\n'}
+[1.281119] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool RmKdlIKSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.281243] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/src/ik_solver.cpp:225:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Krows\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.281277] (qp_ik_solver) StderrLine: {'line': b'  225 |         int \x1b[01;35m\x1b[Krows\x1b[m\x1b[K = J_e.rows();   // should be 6\n'}
+[1.281305] (qp_ik_solver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.302243] (-) TimerEvent: {}
+[1.402488] (-) TimerEvent: {}
+[1.502725] (-) TimerEvent: {}
+[1.602940] (-) TimerEvent: {}
+[1.703170] (-) TimerEvent: {}
+[1.803427] (-) TimerEvent: {}
+[1.903701] (-) TimerEvent: {}
+[2.003995] (-) TimerEvent: {}
+[2.104318] (-) TimerEvent: {}
+[2.204643] (-) TimerEvent: {}
+[2.304950] (-) TimerEvent: {}
+[2.405220] (-) TimerEvent: {}
+[2.505482] (-) TimerEvent: {}
+[2.605850] (-) TimerEvent: {}
+[2.706126] (-) TimerEvent: {}
+[2.806418] (-) TimerEvent: {}
+[2.906738] (-) TimerEvent: {}
+[3.007029] (-) TimerEvent: {}
+[3.107340] (-) TimerEvent: {}
+[3.207577] (-) TimerEvent: {}
+[3.307833] (-) TimerEvent: {}
+[3.408069] (-) TimerEvent: {}
+[3.508310] (-) TimerEvent: {}
+[3.608508] (-) TimerEvent: {}
+[3.708672] (-) TimerEvent: {}
+[3.808830] (-) TimerEvent: {}
+[3.909022] (-) TimerEvent: {}
+[4.009228] (-) TimerEvent: {}
+[4.109412] (-) TimerEvent: {}
+[4.209639] (-) TimerEvent: {}
+[4.309860] (-) TimerEvent: {}
+[4.410106] (-) TimerEvent: {}
+[4.510324] (-) TimerEvent: {}
+[4.610579] (-) TimerEvent: {}
+[4.710887] (-) TimerEvent: {}
+[4.811080] (-) TimerEvent: {}
+[4.911304] (-) TimerEvent: {}
+[5.011560] (-) TimerEvent: {}
+[5.111795] (-) TimerEvent: {}
+[5.210707] (qp_ik_solver) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX static library libqp_ik_solver_lib.a\x1b[0m\n'}
+[5.211948] (-) TimerEvent: {}
+[5.312262] (-) TimerEvent: {}
+[5.315943] (qp_ik_solver) StdoutLine: {'line': b'[ 60%] Built target qp_ik_solver_lib\n'}
+[5.330208] (qp_ik_solver) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o\x1b[0m\n'}
+[5.412366] (-) TimerEvent: {}
+[5.512646] (-) TimerEvent: {}
+[5.613120] (-) TimerEvent: {}
+[5.713395] (-) TimerEvent: {}
+[5.813672] (-) TimerEvent: {}
+[5.901641] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.901788] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:13:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargc\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.901822] (qp_ik_solver) StderrLine: {'line': b'   13 | int main(\x1b[01;35m\x1b[Kint argc\x1b[m\x1b[K, char** argv)\n'}
+[5.901847] (qp_ik_solver) StderrLine: {'line': b'      |          \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[5.901870] (qp_ik_solver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:13:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargv\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.901896] (qp_ik_solver) StderrLine: {'line': b'   13 | int main(int argc, \x1b[01;35m\x1b[Kchar** argv\x1b[m\x1b[K)\n'}
+[5.901918] (qp_ik_solver) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[5.913739] (-) TimerEvent: {}
+[6.013908] (-) TimerEvent: {}
+[6.040771] (qp_ik_solver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ik_demo\x1b[0m\n'}
+[6.114013] (-) TimerEvent: {}
+[6.186519] (qp_ik_solver) StdoutLine: {'line': b'[100%] Built target ik_demo\n'}
+[6.193480] (qp_ik_solver) CommandEnded: {'returncode': 0}
+[6.193741] (qp_ik_solver) JobProgress: {'identifier': 'qp_ik_solver', 'progress': 'install'}
+[6.198610] (qp_ik_solver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xinlong/qpik/build/qp_ik_solver'], 'cwd': '/home/xinlong/qpik/build/qp_ik_solver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:en'), ('USER', 'xinlong'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/xinlong/qpik/install/qp_ik_solver/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xinlong'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/xinlong/qpik/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2134'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/xinlong/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xinlong/qpik/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xinlong'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xinlong/qpik/install/qp_ik_solver/lib/x86_64-linux-gnu/pkgconfig:/home/xinlong/qpik/install/qp_ik_solver/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xinlong'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xinlong/qpik/install/qp_ik_solver/bin:/opt/ros/humble/bin:/home/xinlong/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/xinlong-Legion-Y7000P-IRX10:@/tmp/.ICE-unix/2134,unix/xinlong-Legion-Y7000P-IRX10:/tmp/.ICE-unix/2134'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bd000bd7_864e_495b_82f0_84e75b6c1fbf'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KKDVI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/xinlong/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xinlong/qpik/build/qp_ik_solver'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/xinlong/miniconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b3f729e927fdd58f341f8f8c6964be15'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/xinlong/qpik/install/qp_ik_solver:/opt/ros/humble')]), 'shell': False}
+[6.202768] (qp_ik_solver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.203524] (qp_ik_solver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.203592] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/lib/libqp_ik_solver_lib.a\n'}
+[6.207510] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/bin/ik_demo\n'}
+[6.211290] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/include/ik_solver.h\n'}
+[6.214065] (-) TimerEvent: {}
+[6.215661] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/include/qp_ik_solver.h\n'}
+[6.219614] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/library_path.sh\n'}
+[6.223665] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/library_path.dsv\n'}
+[6.227630] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/package_run_dependencies/qp_ik_solver\n'}
+[6.231578] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/parent_prefix_path/qp_ik_solver\n'}
+[6.235451] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/ament_prefix_path.sh\n'}
+[6.239694] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/ament_prefix_path.dsv\n'}
+[6.243366] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/path.sh\n'}
+[6.247314] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/path.dsv\n'}
+[6.251157] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.bash\n'}
+[6.254881] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.sh\n'}
+[6.258889] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.zsh\n'}
+[6.263284] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.dsv\n'}
+[6.267051] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/package.dsv\n'}
+[6.271315] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/packages/qp_ik_solver\n'}
+[6.275012] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.278829] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.282976] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.286854] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/qp_ik_solverConfig.cmake\n'}
+[6.290714] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/qp_ik_solverConfig-version.cmake\n'}
+[6.294238] (qp_ik_solver) StdoutLine: {'line': b'-- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/package.xml\n'}
+[6.300072] (qp_ik_solver) CommandEnded: {'returncode': 0}
+[6.308419] (qp_ik_solver) JobEnded: {'identifier': 'qp_ik_solver', 'rc': 0}
+[6.308721] (-) EventReactorShutdown: {}
