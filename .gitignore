@@ -1,0 +1,10 @@
+# ROS2 / colcon 常用忽略
+build/
+install/
+log/
+
+# 临时文件
+*.pyc
+*.swp
+*.bak
+*.DS_Store
