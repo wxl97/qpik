@@ -1,0 +1,13 @@
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedOSQP(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:395:47:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[KKDL::Jacobian[m[K’ to ‘[01m[Kconst KDL::JntArray&[m[K’
+  395 |                 manip = computeManipulability([01;31m[Kjac_kdl_tmp[m[K);
+      |                                               [01;31m[K^~~~~~~~~~~[m[K
+      |                                               [01;31m[K|[m[K
+      |                                               [01;31m[KKDL::Jacobian[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:142:63:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kdouble QpIkSolver::computeManipulability(const KDL::JntArray&)[m[K’
+  142 | double QpIkSolver::computeManipulability([01;36m[Kconst KDL::JntArray& q[m[K)
+      |                                          [01;36m[K~~~~~~~~~~~~~~~~~~~~~^[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

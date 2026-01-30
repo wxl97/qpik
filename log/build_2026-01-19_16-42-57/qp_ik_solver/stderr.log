@@ -1,0 +1,19 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+    1 | bool [01;31m[KQpIkSolver[m[K::solveFromSeed(const KDL::JntArray& q_seed,
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1:38:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+    1 | bool QpIkSolver::solveFromSeed(const [01;31m[KKDL[m[K::JntArray& q_seed,
+      |                                      [01;31m[K^~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1:51:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+    1 | bool QpIkSolver::solveFromSeed(const KDL::JntArray[01;31m[K&[m[K q_seed,
+      |                                                   [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1:51:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+    1 | bool QpIkSolver::solveFromSeed[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K q_seed,
+      |                               [34m[K~[m[K                   [01;31m[K^[m[K
+      |                                                   [32m[K)[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1:53:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kq_seed[m[K’
+    1 | bool QpIkSolver::solveFromSeed(const KDL::JntArray& [01;31m[Kq_seed[m[K,
+      |                                                     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/xinlong/qpik/build/qp_ik_solver/libqp_ik_solver_lib.a" "/home/xinlong/qpik/build/qp_ik_solver/ik_demo" "TARGETS" "qp_ik_solver_lib" "ik_demo" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "lib/qp_ik_solver")

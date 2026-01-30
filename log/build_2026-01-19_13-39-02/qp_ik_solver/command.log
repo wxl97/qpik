@@ -1,0 +1,2 @@
+Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

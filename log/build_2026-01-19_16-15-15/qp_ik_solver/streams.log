@@ -1,0 +1,15 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.036s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.046s] [ 42%] Built target qp_ik_solver_lib
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.062s] [ 71%] Built target qp_kdl_ik
+[0.063s] [ 85%] [32m[1mLinking CXX executable ik_demo[0m
+[0.106s] /usr/bin/ld: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o: in function `main':
+[0.106s] test_qp_ik.cpp:(.text+0x363): undefined reference to `QpIkSolver::QpIkSolver(KDL::Chain const&, KDL::JntArray const&, double)'
+[0.106s] /usr/bin/ld: test_qp_ik.cpp:(.text+0x57f): undefined reference to `QpIkSolver::setJointLimits(KDL::JntArray const&, KDL::JntArray const&)'
+[0.106s] /usr/bin/ld: test_qp_ik.cpp:(.text+0x81f): undefined reference to `QpIkSolver::solve(KDL::JntArray const&, KDL::Frame const&, KDL::JntArray&)'
+[0.109s] collect2: error: ld returned 1 exit status
+[0.110s] gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:156: ik_demo] Error 1
+[0.110s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+[0.111s] gmake: *** [Makefile:146: all] Error 2
+[0.113s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

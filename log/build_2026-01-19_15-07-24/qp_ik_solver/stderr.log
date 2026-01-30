@@ -1,0 +1,23 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:92:29:[m[K [01;31m[Kerror: [m[K‘[01m[Krepeat_times[m[K’ was not declared in this scope
+   92 |         for (int k = 0; k < [01;31m[Krepeat_times[m[K; ++k) {
+      |                             [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:124:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolve_times[m[K’ was not declared in this scope
+  124 |     for (size_t i = 0; i < [01;31m[Ksolve_times[m[K.size(); ++i) {
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:125:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ksuccess_flags[m[K’ was not declared in this scope
+  125 |         if ([01;31m[Ksuccess_flags[m[K[i]) success_count++;
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:132:76:[m[K [01;31m[Kerror: [m[K‘[01m[Ktotal_time[m[K’ was not declared in this scope; did you mean ‘[01m[Klocaltime[m[K’?
+  132 |     std::cout << "  Total time: " << std::fixed << std::setprecision(3) << [01;31m[Ktotal_time[m[K << " ms" << std::endl;
+      |                                                                            [01;31m[K^~~~~~~~~~[m[K
+      |                                                                            [32m[Klocaltime[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:139:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolve_times[m[K’ was not declared in this scope
+  139 |     for (size_t i = 0; i < [01;31m[Ksolve_times[m[K.size(); ++i) {
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:142:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksuccess_flags[m[K’ was not declared in this scope
+  142 |                   << ([01;31m[Ksuccess_flags[m[K[i] ? "[OK]" : "[FAIL]") << std::endl;
+      |                       [01;31m[K^~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

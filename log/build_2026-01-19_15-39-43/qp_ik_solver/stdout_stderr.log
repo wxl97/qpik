@@ -1,0 +1,34 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:113:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass OsqpEigen::Solver[m[K’ has no member named ‘[01m[KresetSolver[m[K’
+  113 |             osqp_solver_->[01;31m[KresetSolver[m[K();  // 重置内部 warm start
+      |                           [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:175:33:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[KEigen::SparseMatrix<double, 0, int> H[m[K’
+  175 |     Eigen::SparseMatrix<double> [01;31m[KH[m[K(n, n);
+      |                                 [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:168:33:[m[K [01;36m[Knote: [m[K‘[01m[KEigen::SparseMatrix<double, 0, int> H[m[K’ previously declared here
+  168 |     Eigen::SparseMatrix<double> [01;36m[KH[m[K(n, n);
+      |                                 [01;36m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:176:21:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[KEigen::VectorXd g[m[K’
+  176 |     Eigen::VectorXd [01;31m[Kg[m[K(n);
+      |                     [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:169:21:[m[K [01;36m[Knote: [m[K‘[01m[KEigen::VectorXd g[m[K’ previously declared here
+  169 |     Eigen::VectorXd [01;36m[Kg[m[K(n);
+      |                     [01;36m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:177:21:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[KEigen::VectorXd lower[m[K’
+  177 |     Eigen::VectorXd [01;31m[Klower[m[K(n), upper(n);
+      |                     [01;31m[K^~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:170:21:[m[K [01;36m[Knote: [m[K‘[01m[KEigen::VectorXd lower[m[K’ previously declared here
+  170 |     Eigen::VectorXd [01;36m[Klower[m[K(n);
+      |                     [01;36m[K^~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:177:31:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[KEigen::VectorXd upper[m[K’
+  177 |     Eigen::VectorXd lower(n), [01;31m[Kupper[m[K(n);
+      |                               [01;31m[K^~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:171:21:[m[K [01;36m[Knote: [m[K‘[01m[KEigen::VectorXd upper[m[K’ previously declared here
+  171 |     Eigen::VectorXd [01;36m[Kupper[m[K(n);
+      |                     [01;36m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

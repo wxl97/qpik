@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[ 28%] [32m[1mLinking CXX static library libqp_ik_solver_lib.a[0m
+[ 42%] Built target qp_ik_solver_lib
+[35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[ 57%] [32m[1mLinking CXX shared module qp_kdl_ik.cpython-310-x86_64-linux-gnu.so[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[ 85%] Built target qp_kdl_ik
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kee_f_[m[K’ was not declared in this scope
+  113 |                   << [01;31m[Kee_f_[m[K
+      |                      [01;31m[K^~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:27:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  113 |                   << ee_f_
+      |                           [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:79:55:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   79 |     for (size_t idx = 0; idx < targets.size(); ++idx) [01;36m[K{[m[K
+      |                                                       [01;36m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:27:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  113 |                   << ee_f_
+      |                           [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:15:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   15 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -21,6 +21,9 @@ add_library(${PROJECT_NAME}_lib
   src/ik_solver.cpp
   src/qp_ik_solver.cpp
 )
+# Make sure the library is position-independent (required when linking
+# a static archive into a shared object such as a Python extension)
+set_target_properties(${PROJECT_NAME}_lib PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_include_directories(${PROJECT_NAME}_lib PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
@@ -51,6 +54,29 @@ ament_target_dependencies(ik_demo
   orocos_kdl
   kdl_parser
   Eigen3
+)
+
+# ------------------------
+# Python bindings (pybind11)
+# ------------------------
+# Ensure a Python dev environment is found before asking pybind11 to create modules
+find_package(Python3 REQUIRED COMPONENTS Interpreter Development)
+find_package(pybind11 REQUIRED)
+pybind11_add_module(qp_kdl_ik python_bindings/pybind_ik.cpp)
+
+target_include_directories(qp_kdl_ik PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+)
+
+target_link_libraries(qp_kdl_ik PRIVATE ${PROJECT_NAME}_lib)
+# Note: avoid calling ament_target_dependencies here because it uses the plain
+# form of target_link_libraries while pybind11/FindPython already used the
+# keyword form; mixing them causes a CMake error. The needed deps are
+# transitively linked via ${PROJECT_NAME}_lib.
+
+# Install python module
+install(TARGETS qp_kdl_ik
+  LIBRARY DESTINATION lib
 )
 
 # ------------------------

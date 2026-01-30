@@ -1,0 +1,18 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.042s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[3.712s] [ 28%] [32m[1mLinking CXX static library libqp_ik_solver_lib.a[0m
+[3.819s] [ 42%] Built target qp_ik_solver_lib
+[3.828s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[3.837s] [ 57%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[3.837s] [ 71%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[3.882s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:6:10:[m[K [01;31m[Kfatal error: [m[Kqp_ik_solver/qp_ik_solver.h: No such file or directory
+[3.882s]     6 | #include [01;31m[K"qp_ik_solver/qp_ik_solver.h"[m[K
+[3.882s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.882s] compilation terminated.
+[3.884s] gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+[3.884s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+[3.884s] gmake[1]: *** Waiting for unfinished jobs....
+[5.397s] [ 85%] [32m[1mLinking CXX shared module qp_kdl_ik.cpython-310-x86_64-linux-gnu.so[0m
+[6.423s] [ 85%] Built target qp_kdl_ik
+[6.423s] gmake: *** [Makefile:146: all] Error 2
+[6.425s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

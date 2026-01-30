@@ -223,6 +223,19 @@ ik_demo/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ik_demo.dir/build.make CMakeFiles/ik_demo.dir/build
 .PHONY : ik_demo/fast
 
+#=============================================================================
+# Target rules for targets named qp_kdl_ik
+
+# Build rule for target.
+qp_kdl_ik: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qp_kdl_ik
+.PHONY : qp_kdl_ik
+
+# fast build rule for target.
+qp_kdl_ik/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/build
+.PHONY : qp_kdl_ik/fast
+
 examples/test_qp_ik.o: examples/test_qp_ik.cpp.o
 .PHONY : examples/test_qp_ik.o
 
@@ -246,6 +259,30 @@ examples/test_qp_ik.s: examples/test_qp_ik.cpp.s
 examples/test_qp_ik.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ik_demo.dir/build.make CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.s
 .PHONY : examples/test_qp_ik.cpp.s
+
+python_bindings/pybind_ik.o: python_bindings/pybind_ik.cpp.o
+.PHONY : python_bindings/pybind_ik.o
+
+# target to build an object file
+python_bindings/pybind_ik.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o
+.PHONY : python_bindings/pybind_ik.cpp.o
+
+python_bindings/pybind_ik.i: python_bindings/pybind_ik.cpp.i
+.PHONY : python_bindings/pybind_ik.i
+
+# target to preprocess a source file
+python_bindings/pybind_ik.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.i
+.PHONY : python_bindings/pybind_ik.cpp.i
+
+python_bindings/pybind_ik.s: python_bindings/pybind_ik.cpp.s
+.PHONY : python_bindings/pybind_ik.s
+
+# target to generate assembly for a file
+python_bindings/pybind_ik.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.s
+.PHONY : python_bindings/pybind_ik.cpp.s
 
 src/ik_solver.o: src/ik_solver.cpp.o
 .PHONY : src/ik_solver.o
@@ -312,9 +349,13 @@ help:
 	@echo "... uninstall"
 	@echo "... ik_demo"
 	@echo "... qp_ik_solver_lib"
+	@echo "... qp_kdl_ik"
 	@echo "... examples/test_qp_ik.o"
 	@echo "... examples/test_qp_ik.i"
 	@echo "... examples/test_qp_ik.s"
+	@echo "... python_bindings/pybind_ik.o"
+	@echo "... python_bindings/pybind_ik.i"
+	@echo "... python_bindings/pybind_ik.s"
 	@echo "... src/ik_solver.o"
 	@echo "... src/ik_solver.i"
 	@echo "... src/ik_solver.s"

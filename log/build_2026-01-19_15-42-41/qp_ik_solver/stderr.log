@@ -1,0 +1,7 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:113:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass OsqpEigen::Solver[m[K’ has no member named ‘[01m[Kreset[m[K’
+  113 |             osqp_solver_->[01;31m[Kreset[m[K();  // 重置内部 warm start
+      |                           [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

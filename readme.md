@@ -121,6 +121,34 @@ ros2 run qp_ik_solver ik_demo
 - 解析 URDF，构建 KDL chain
 - 创建 `QpIkSolver`，设置 joint limits
 - 对多个目标 pose 进行 IK 求解并计算 FK 误差
+- **记录并统计每个目标点的求解耗时**（以毫秒计）
+
+### 输出示例
+
+运行后会显示每个目标点的详细求解信息，包括：
+- **单个目标耗时**（毫秒）：`[TIMING] Target 1 solve time: 45.123 ms [SUCCESS]`
+- **汇总统计表**（在所有目标求解后）：
+  - 总耗时 / 平均耗时 / 最小耗时 / 最大耗时
+  - 每个目标的成功/失败状态
+
+例如：
+```
+[SUMMARY] IK Solving Statistics
+============================================================
+Total targets solved: 2
+Successfully solved: 2 / 2
+
+Timing Statistics (in milliseconds):
+  Total time: 87.456 ms
+  Average time: 43.728 ms
+  Min time: 42.123 ms
+  Max time: 45.333 ms
+
+Detailed Results:
+  Target 1: 42.123 ms [OK]
+  Target 2: 45.333 ms [OK]
+============================================================
+```
 
 ---
 

@@ -1,0 +1,12 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:123:26:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KQpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’
+  123 |         if ([01;31m[KsolveFromSeed(seed, target, q_temp, local_err)[m[K) {
+      |             [01;31m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:2[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:54:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&, int&)[m[K’
+   54 |     bool [01;36m[KsolveFromSeed[m[K(const KDL::JntArray& q_seed,
+      |          [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:54:10:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 4 provided
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

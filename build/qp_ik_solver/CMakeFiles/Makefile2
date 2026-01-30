@@ -65,6 +65,7 @@ CMAKE_BINARY_DIR = /home/xinlong/qpik/build/qp_ik_solver
 # The main recursive "all" target.
 all: CMakeFiles/qp_ik_solver_lib.dir/all
 all: CMakeFiles/ik_demo.dir/all
+all: CMakeFiles/qp_kdl_ik.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -76,6 +77,7 @@ clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/qp_ik_solver_uninstall.dir/clean
 clean: CMakeFiles/qp_ik_solver_lib.dir/clean
 clean: CMakeFiles/ik_demo.dir/clean
+clean: CMakeFiles/qp_kdl_ik.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -181,6 +183,32 @@ ik_demo: CMakeFiles/ik_demo.dir/rule
 CMakeFiles/ik_demo.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ik_demo.dir/build.make CMakeFiles/ik_demo.dir/clean
 .PHONY : CMakeFiles/ik_demo.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/qp_kdl_ik.dir
+
+# All Build rule for target.
+CMakeFiles/qp_kdl_ik.dir/all: CMakeFiles/qp_ik_solver_lib.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/xinlong/qpik/build/qp_ik_solver/CMakeFiles --progress-num=6,7 "Built target qp_kdl_ik"
+.PHONY : CMakeFiles/qp_kdl_ik.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/qp_kdl_ik.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/qp_kdl_ik.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles 0
+.PHONY : CMakeFiles/qp_kdl_ik.dir/rule
+
+# Convenience name for target.
+qp_kdl_ik: CMakeFiles/qp_kdl_ik.dir/rule
+.PHONY : qp_kdl_ik
+
+# clean rule for target.
+CMakeFiles/qp_kdl_ik.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/qp_kdl_ik.dir/build.make CMakeFiles/qp_kdl_ik.dir/clean
+.PHONY : CMakeFiles/qp_kdl_ik.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

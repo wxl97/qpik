@@ -1,0 +1,39 @@
+[0.027s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.128s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.204s] [ 42%] Built target qp_ik_solver_lib
+[0.226s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.228s] [35m[1mConsolidate compiler generated dependencies of target qp_kdl_ik[0m
+[0.268s] [ 71%] Built target ik_demo
+[0.274s] [ 85%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[5.456s] [100%] [32m[1mLinking CXX shared module qp_kdl_ik.cpython-310-x86_64-linux-gnu.so[0m
+[9.640s] [100%] Built target qp_kdl_ik
+[9.659s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[9.664s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xinlong/qpik/build/qp_ik_solver
+[9.675s] -- Install configuration: ""
+[9.676s] -- Execute custom install script
+[9.677s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/lib/qp_kdl_ik.cpython-310-x86_64-linux-gnu.so
+[9.677s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/lib/libqp_ik_solver_lib.a
+[9.677s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/lib/qp_ik_solver/ik_demo
+[9.678s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/include/ik_solver.h
+[9.678s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/include/qp_ik_solver.h
+[9.678s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/library_path.sh
+[9.678s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/library_path.dsv
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/package_run_dependencies/qp_ik_solver
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/parent_prefix_path/qp_ik_solver
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/ament_prefix_path.sh
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/ament_prefix_path.dsv
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/path.sh
+[9.679s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/environment/path.dsv
+[9.680s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.bash
+[9.680s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.sh
+[9.680s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.zsh
+[9.680s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/local_setup.dsv
+[9.680s] -- Symlinking: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/package.dsv
+[9.694s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/ament_index/resource_index/packages/qp_ik_solver
+[9.694s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.694s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_libraries-extras.cmake
+[9.694s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.695s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/qp_ik_solverConfig.cmake
+[9.695s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/cmake/qp_ik_solverConfig-version.cmake
+[9.695s] -- Up-to-date symlink: /home/xinlong/qpik/install/qp_ik_solver/share/qp_ik_solver/package.xml
+[9.698s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xinlong/qpik/build/qp_ik_solver

@@ -1,0 +1,21 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.040s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[3.709s] [ 28%] [32m[1mLinking CXX static library libqp_ik_solver_lib.a[0m
+[3.809s] [ 42%] Built target qp_ik_solver_lib
+[3.818s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[3.827s] [ 57%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[3.829s] [ 71%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[4.615s] [ 85%] [32m[1mLinking CXX executable ik_demo[0m
+[4.767s] [ 85%] Built target ik_demo
+[4.768s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[4.768s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:85:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_deg[m[K’
+[4.768s]    85 |                 bool ok = self.[01;31m[Kfk_deg[m[K(q_kdl, out);
+[4.768s]       |                                [01;31m[K^~~~~~[m[K
+[4.768s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[4.768s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:108:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_rad[m[K’
+[4.768s]   108 |                 bool ok = self.[01;31m[Kfk_rad[m[K(q_kdl, out);
+[4.768s]       |                                [01;31m[K^~~~~~[m[K
+[5.170s] gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+[5.170s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+[5.170s] gmake: *** [Makefile:146: all] Error 2
+[5.172s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

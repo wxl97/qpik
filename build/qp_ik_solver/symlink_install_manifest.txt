@@ -1,3 +1,4 @@
+/home/xinlong/qpik/install/qp_ik_solver/lib/qp_kdl_ik.cpython-310-x86_64-linux-gnu.so
 /home/xinlong/qpik/install/qp_ik_solver/lib/libqp_ik_solver_lib.a
 /home/xinlong/qpik/install/qp_ik_solver/lib/qp_ik_solver/ik_demo
 /home/xinlong/qpik/install/qp_ik_solver/include/ik_solver.h

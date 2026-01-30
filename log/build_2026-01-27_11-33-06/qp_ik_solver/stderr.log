@@ -1,0 +1,7 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:413:30:[m[K [01;31m[Kerror: [m[Kconversion from ‘[01m[Kdouble[m[K’ to non-scalar type ‘[01m[KEigen::VectorXd[m[K’ {aka ‘[01m[KEigen::Matrix<double, -1, 1>[m[K’} requested
+  413 |         Eigen::VectorXd dq = [01;31m[K0.3[m[K;
+      |                              [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,17 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.039s] [ 42%] Built target qp_ik_solver_lib
+[0.046s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.050s] [ 57%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[0.053s] [ 85%] Built target ik_demo
+[1.026s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[1.026s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:90:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_deg[m[K’
+[1.026s]    90 |                 bool ok = self.[01;31m[Kfk_deg[m[K(q_kdl, out);
+[1.026s]       |                                [01;31m[K^~~~~~[m[K
+[1.026s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[1.027s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:113:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_rad[m[K’
+[1.027s]   113 |                 bool ok = self.[01;31m[Kfk_rad[m[K(q_kdl, out);
+[1.027s]       |                                [01;31m[K^~~~~~[m[K
+[1.436s] gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+[1.436s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+[1.437s] gmake: *** [Makefile:146: all] Error 2
+[1.438s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

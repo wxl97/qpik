@@ -1,0 +1,6 @@
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[ 28%] [32m[1mLinking CXX static library libqp_ik_solver_lib.a[0m
+[ 42%] Built target qp_ik_solver_lib
+[35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m

@@ -1,0 +1,172 @@
+[0.005s] Invoking command in '/home/xinlong/qpik/build/rm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xinlong/qpik/src/rm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/xinlong/qpik/install/rm_description
+[0.038s] -- The C compiler identification is GNU 11.4.0
+[0.068s] -- The CXX compiler identification is GNU 11.4.0
+[0.072s] -- Detecting C compiler ABI info
+[0.118s] -- Detecting C compiler ABI info - done
+[0.121s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.121s] -- Detecting C compile features
+[0.122s] -- Detecting C compile features - done
+[0.123s] -- Detecting CXX compiler ABI info
+[0.169s] -- Detecting CXX compiler ABI info - done
+[0.172s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.173s] -- Detecting CXX compile features
+[0.173s] -- Detecting CXX compile features - done
+[0.174s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.253s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.282s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.295s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.336s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.340s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.340s] -- Added test 'lint_cmake' to check CMake code style
+[0.340s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.342s] -- Added test 'xmllint' to check XML markup files
+[0.343s] -- Configuring done
+[0.344s] -- Generating done
+[0.344s] -- Build files have been written to: /home/xinlong/qpik/build/rm_description
+[0.348s] Invoked command in '/home/xinlong/qpik/build/rm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xinlong/qpik/src/rm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/xinlong/qpik/install/rm_description
+[0.349s] Invoking command in '/home/xinlong/qpik/build/rm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/rm_description -- -j32 -l32
+[0.370s] Invoked command in '/home/xinlong/qpik/build/rm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/rm_description -- -j32 -l32
+[0.376s] Invoking command in '/home/xinlong/qpik/build/rm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xinlong/qpik/build/rm_description
+[0.381s] -- Install configuration: ""
+[0.381s] -- Execute custom install script
+[0.381s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_63_6f_display.launch.py
+[0.387s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_63_6fb_display.launch.py
+[0.393s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_63_display.launch.py
+[0.397s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_65_6f_display.launch.py
+[0.402s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_65_6fb_display.launch.py
+[0.406s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_65_display.launch.py
+[0.411s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_75_6f_display.launch.py
+[0.416s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_75_6fb_display.launch.py
+[0.421s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_75_display.launch.py
+[0.425s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_eco63_6fb_display.launch.py
+[0.431s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_eco63_display.launch.py
+[0.435s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_eco65_6f_display.launch.py
+[0.438s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_eco65_6fb_display.launch.py
+[0.442s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_eco65_display.launch.py
+[0.447s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_gen72_II_display.launch.py
+[0.453s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/launch/rm_gen72_display.launch.py
+[0.458s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/display_arm.rviz
+[0.464s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65.urdf
+[0.469s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65.urdf.xacro
+[0.475s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65_6f.urdf
+[0.480s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65_6fb.urdf
+[0.486s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65_description.csv
+[0.492s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65_gazebo.urdf
+[0.496s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_65_gazebo.urdf.xacro
+[0.500s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75.urdf
+[0.505s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75.urdf.xacro
+[0.510s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75_6f.urdf
+[0.516s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75_6fb.urdf
+[0.520s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75_description.csv
+[0.525s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75_gazebo.urdf
+[0.529s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_75_gazebo.urdf.xacro
+[0.533s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63.csv
+[0.536s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63.urdf
+[0.540s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63.urdf.xacro
+[0.545s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63_6fb.urdf
+[0.550s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63_gazebo.urdf
+[0.555s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco63_gazebo.urdf.xacro
+[0.560s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65.csv
+[0.564s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65.urdf
+[0.569s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65.urdf.xacro
+[0.575s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65_6f.urdf
+[0.580s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65_6fb.urdf
+[0.584s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65_gazebo.urdf
+[0.588s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_eco65_gazebo.urdf.xacro
+[0.592s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_gen72.csv
+[0.596s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_gen72.urdf
+[0.601s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_gen72_II.urdf
+[0.606s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_gen72_II_gazebo.urdf
+[0.611s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rm_gen72_gazebo.urdf
+[0.616s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63.urdf
+[0.621s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63.urdf.xacro
+[0.627s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_6f.urdf
+[0.632s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_6fb.urdf
+[0.636s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_6fb_description.urdf.xacro
+[0.642s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_description.csv
+[0.647s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_gazebo.urdf
+[0.652s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/urdf/rml_63_gazebo.urdf.xacro
+[0.659s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/base_link.STL
+[0.664s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link1.STL
+[0.669s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link2.STL
+[0.675s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link3.STL
+[0.679s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link4.STL
+[0.684s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link5.STL
+[0.689s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link6.STL
+[0.692s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link6_6f.STL
+[0.698s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_63_arm/link6_6fb.STL
+[0.702s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/base_link.STL
+[0.708s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link1.STL
+[0.713s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link2.STL
+[0.719s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link3.STL
+[0.724s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link4.STL
+[0.728s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link5.STL
+[0.733s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link6.STL
+[0.738s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link6_6f.STL
+[0.742s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_65_arm/link6_6fb.STL
+[0.746s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/base_link.STL
+[0.751s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link1.STL
+[0.755s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link2.STL
+[0.759s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link3.STL
+[0.763s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link4.STL
+[0.767s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link5.STL
+[0.772s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link6.STL
+[0.776s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link7.STL
+[0.780s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link7_6f.STL
+[0.786s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_75_arm/link7_6fb.STL
+[0.790s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link1.STL
+[0.795s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link2.STL
+[0.801s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link3.STL
+[0.806s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link4.STL
+[0.811s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link5.STL
+[0.816s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/Link6.STL
+[0.822s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco62_arm/base_link.STL
+[0.826s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link1.STL
+[0.830s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link2.STL
+[0.835s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link3.STL
+[0.838s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link4.STL
+[0.843s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link5.STL
+[0.847s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link6.STL
+[0.851s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/Link6_6fb.STL
+[0.856s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco63_arm/base_link.STL
+[0.861s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link1.STL
+[0.865s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link2.STL
+[0.869s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link3.STL
+[0.874s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link4.STL
+[0.879s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link5.STL
+[0.883s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link6.STL
+[0.888s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link6_6f.STL
+[0.893s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/Link6_6fb.STL
+[0.897s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_eco65_arm/baselink.STL
+[0.902s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link1.STL
+[0.907s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link2.STL
+[0.912s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link3.STL
+[0.920s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link4.STL
+[0.925s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link5.STL
+[0.931s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link6.STL
+[0.936s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/Link7.STL
+[0.941s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_II_arm/base_link.STL
+[0.945s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link1.STL
+[0.951s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link2.STL
+[0.956s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link3.STL
+[0.960s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link4.STL
+[0.964s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link5.STL
+[0.970s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link6.STL
+[0.975s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/Link7.STL
+[0.980s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/meshes/rm_gen72_arm/base_link.STL
+[0.986s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/ament_index/resource_index/package_run_dependencies/rm_description
+[0.990s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/ament_index/resource_index/parent_prefix_path/rm_description
+[0.995s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/environment/ament_prefix_path.sh
+[1.000s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/environment/ament_prefix_path.dsv
+[1.005s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/environment/path.sh
+[1.010s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/environment/path.dsv
+[1.016s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/local_setup.bash
+[1.021s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/local_setup.sh
+[1.027s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/local_setup.zsh
+[1.033s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/local_setup.dsv
+[1.038s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/package.dsv
+[1.043s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/ament_index/resource_index/packages/rm_description
+[1.048s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/cmake/rm_descriptionConfig.cmake
+[1.053s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/cmake/rm_descriptionConfig-version.cmake
+[1.057s] -- Symlinking: /home/xinlong/qpik/install/rm_description/share/rm_description/package.xml
+[1.063s] Invoked command in '/home/xinlong/qpik/build/rm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xinlong/qpik/build/rm_description

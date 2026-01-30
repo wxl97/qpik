@@ -1,0 +1,14 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.030s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.040s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.702s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&, int&)[m[K’:
+[0.702s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:274:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass OsqpEigen::Solver[m[K’ has no member named ‘[01m[KwarmStartPrimal[m[K’
+[0.702s]   274 |         solver.[01;31m[KwarmStartPrimal[m[K(x0);
+[0.702s]       |                [01;31m[K^~~~~~~~~~~~~~~[m[K
+[0.702s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:275:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass OsqpEigen::Solver[m[K’ has no member named ‘[01m[KwarmStartDual[m[K’
+[0.703s]   275 |         solver.[01;31m[KwarmStartDual[m[K(y0);
+[0.703s]       |                [01;31m[K^~~~~~~~~~~~~[m[K
+[2.364s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[2.364s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[2.364s] gmake: *** [Makefile:146: all] Error 2
+[2.365s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

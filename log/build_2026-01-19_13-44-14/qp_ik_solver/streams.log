@@ -1,0 +1,16 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.041s] [ 42%] Built target qp_ik_solver_lib
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target qp_kdl_ik[0m
+[0.055s] [ 57%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[0.057s] [ 71%] [32mBuilding CXX object CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o[0m
+[0.867s] [ 85%] [32m[1mLinking CXX executable ik_demo[0m
+[1.001s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In function ‘[01m[Kvoid pybind11_init_qp_kdl_ik(pybind11::module_&)[m[K’:
+[1.001s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:25:30:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K)[m[K’ token
+[1.001s]    25 |                              [01;31m[K)[m[K {
+[1.001s]       |                              [01;31m[K^[m[K
+[1.028s] [ 85%] Built target ik_demo
+[1.405s] gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+[1.405s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+[1.406s] gmake: *** [Makefile:146: all] Error 2
+[1.408s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

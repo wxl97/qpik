@@ -1,0 +1,34 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:775:40:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KOsqpEigen::Data::setHessianMatrix(const Eigen::SparseView<Eigen::Matrix<double, -1, -1> >)[m[K’
+  775 |         [01;31m[Ksolver.data()->setHessianMatrix(H.sparseView())[m[K;
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/OsqpEigen/Data.hpp:154[m[K,
+                 from [01m[K/usr/local/include/OsqpEigen/OsqpEigen.h:11[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:13[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1[m[K:
+[01m[K/usr/local/include/OsqpEigen/Data.tpp:13:6:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Derived> bool OsqpEigen::Data::setHessianMatrix(const Eigen::SparseCompressedBase<Derived>&)[m[K’
+   13 | bool [01;36m[KOsqpEigen[m[K::Data::setHessianMatrix(const Eigen::SparseCompressedBase<Derived> &hessianMatrix)
+      |      [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/OsqpEigen/Data.tpp:13:6:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:775:40:[m[K [01;36m[Knote: [m[K  ‘[01m[Kconst Eigen::SparseView<Eigen::Matrix<double, -1, -1> >[m[K’ is not derived from ‘[01m[Kconst Eigen::SparseCompressedBase<Derived>[m[K’
+  775 |         [01;36m[Ksolver.data()->setHessianMatrix(H.sparseView())[m[K;
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:777:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KOsqpEigen::Data::setLinearConstraintsMatrix(const Eigen::SparseView<Eigen::CwiseNullaryOp<Eigen::internal::scalar_identity_op<double>, Eigen::Matrix<double, -1, -1> > >)[m[K’
+  777 |         [01;31m[Ksolver.data()->setLinearConstraintsMatrix(Eigen::MatrixXd::Identity(dof, dof).sparseView())[m[K;
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/OsqpEigen/Data.hpp:154[m[K,
+                 from [01m[K/usr/local/include/OsqpEigen/OsqpEigen.h:11[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:13[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1[m[K:
+[01m[K/usr/local/include/OsqpEigen/Data.tpp:49:6:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Derived> bool OsqpEigen::Data::setLinearConstraintsMatrix(const Eigen::SparseCompressedBase<Derived>&)[m[K’
+   49 | bool [01;36m[KOsqpEigen[m[K::Data::setLinearConstraintsMatrix(const Eigen::SparseCompressedBase<Derived> &linearConstraintsMatrix)
+      |      [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/local/include/OsqpEigen/Data.tpp:49:6:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:777:50:[m[K [01;36m[Knote: [m[K  ‘[01m[Kconst Eigen::SparseView<Eigen::CwiseNullaryOp<Eigen::internal::scalar_identity_op<double>, Eigen::Matrix<double, -1, -1> > >[m[K’ is not derived from ‘[01m[Kconst Eigen::SparseCompressedBase<Derived>[m[K’
+  777 |         [01;36m[Ksolver.data()->setLinearConstraintsMatrix(Eigen::MatrixXd::Identity(dof, dof).sparseView())[m[K;
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

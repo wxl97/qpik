@@ -1,0 +1,11 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:90:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_deg[m[K’
+   90 |                 bool ok = self.[01;31m[Kfk_deg[m[K(q_kdl, out);
+      |                                [01;31m[K^~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In lambda function:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:113:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[Kfk_rad[m[K’
+  113 |                 bool ok = self.[01;31m[Kfk_rad[m[K(q_kdl, out);
+      |                                [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

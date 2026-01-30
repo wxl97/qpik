@@ -1,0 +1,35 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 42%] Built target qp_ik_solver_lib
+[35m[1mConsolidate compiler generated dependencies of target qp_kdl_ik[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[ 85%] Built target qp_kdl_ik
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:14:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KQpIkSolver::QpIkSolver(std::string&)[m[K’
+   14 |     QpIkSolver solver(urdf[01;31m[K)[m[K;
+      |                           [01;31m[K^[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:6[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:18:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&, double)[m[K’
+   18 |     [01;36m[KQpIkSolver[m[K(const KDL::Chain& chain,
+      |     [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:18:5:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:15:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(QpIkSolver&&)[m[K’
+   15 | class [01;36m[KQpIkSolver[m[K {
+      |       [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:15:7:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[KQpIkSolver&&[m[K’
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:39:31:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[K__gnu_cxx::__alloc_traits<std::allocator<Eigen::Transform<double, 3, 1> >, Eigen::Transform<double, 3, 1> >::value_type[m[K’ {aka ‘[01m[KEigen::Transform<double, 3, 1>[m[K’} to ‘[01m[Kconst KDL::JntArray&[m[K’
+   39 |         bool ok = [01;31m[Ksolver.solve(targets[i], q_init, q_sol)[m[K;
+      |                   [01;31m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:6[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:26:37:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’
+   26 |     bool solve([01;36m[Kconst KDL::JntArray& q_init[m[K,
+      |                [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:61:31:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[K__gnu_cxx::__alloc_traits<std::allocator<Eigen::Transform<double, 3, 1> >, Eigen::Transform<double, 3, 1> >::value_type[m[K’ {aka ‘[01m[KEigen::Transform<double, 3, 1>[m[K’} to ‘[01m[Kconst KDL::JntArray&[m[K’
+   61 |         bool ok = [01;31m[Ksolver.solve(targets[i], q_init, q_sol)[m[K;
+      |                   [01;31m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:6[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:26:37:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’
+   26 |     bool solve([01;36m[Kconst KDL::JntArray& q_init[m[K,
+      |                [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

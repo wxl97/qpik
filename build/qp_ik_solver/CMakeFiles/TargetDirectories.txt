@@ -2,6 +2,7 @@
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/qp_ik_solver_uninstall.dir
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/qp_ik_solver_lib.dir
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/ik_demo.dir
+/home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/qp_kdl_ik.dir
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/test.dir
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/edit_cache.dir
 /home/xinlong/qpik/build/qp_ik_solver/CMakeFiles/rebuild_cache.dir

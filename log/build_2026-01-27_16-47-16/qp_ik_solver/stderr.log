@@ -1,0 +1,13 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:710:23:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[KOsqpEigen::Solver solver[m[K’
+  710 |     OsqpEigen::Solver [01;31m[Ksolver[m[K;
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:698:23:[m[K [01;36m[Knote: [m[K‘[01m[KOsqpEigen::Solver solver[m[K’ previously declared here
+  698 |     OsqpEigen::Solver [01;36m[Ksolver[m[K;
+      |                       [01;36m[K^~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:810:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kdof[m[K’ was not declared in this scope
+  810 |         for (int i = 0; i < [01;31m[Kdof[m[K; ++i)
+      |                             [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

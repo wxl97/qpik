@@ -1,0 +1,29 @@
+[0.006s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.032s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.042s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[3.691s] [ 28%] [32m[1mLinking CXX static library libqp_ik_solver_lib.a[0m
+[3.796s] [ 42%] Built target qp_ik_solver_lib
+[3.804s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[3.810s] [ 57%] [32m[1mLinking CXX shared module qp_kdl_ik.cpython-310-x86_64-linux-gnu.so[0m
+[3.815s] [ 71%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[3.868s] [ 85%] Built target qp_kdl_ik
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kee_f_[m[K’ was not declared in this scope
+[4.402s]   113 |                   << [01;31m[Kee_f_[m[K
+[4.402s]       |                      [01;31m[K^~~~~[m[K
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:27:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[4.402s]   113 |                   << ee_f_
+[4.402s]       |                           [01;31m[K^[m[K
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:79:55:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[4.402s]    79 |     for (size_t idx = 0; idx < targets.size(); ++idx) [01;36m[K{[m[K
+[4.402s]       |                                                       [01;36m[K^[m[K
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:113:27:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[4.402s]   113 |                   << ee_f_
+[4.402s]       |                           [01;31m[K^[m[K
+[4.402s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:15:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[4.402s]    15 | [01;36m[K{[m[K
+[4.402s]       | [01;36m[K^[m[K
+[4.495s] gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+[4.495s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+[4.495s] gmake: *** [Makefile:146: all] Error 2
+[4.497s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

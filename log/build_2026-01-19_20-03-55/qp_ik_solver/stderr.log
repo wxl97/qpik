@@ -1,0 +1,7 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:45:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass QpIkSolver[m[K’ has no member named ‘[01m[KsetVerbose[m[K’
+   45 |     solver.[01;31m[KsetVerbose[m[K(true);
+      |            [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

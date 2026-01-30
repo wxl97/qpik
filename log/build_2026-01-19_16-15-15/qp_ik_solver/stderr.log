@@ -1,0 +1,8 @@
+/usr/bin/ld: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o: in function `main':
+test_qp_ik.cpp:(.text+0x363): undefined reference to `QpIkSolver::QpIkSolver(KDL::Chain const&, KDL::JntArray const&, double)'
+/usr/bin/ld: test_qp_ik.cpp:(.text+0x57f): undefined reference to `QpIkSolver::setJointLimits(KDL::JntArray const&, KDL::JntArray const&)'
+/usr/bin/ld: test_qp_ik.cpp:(.text+0x81f): undefined reference to `QpIkSolver::solve(KDL::JntArray const&, KDL::Frame const&, KDL::JntArray&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:156: ik_demo] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

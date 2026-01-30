@@ -1,0 +1,15 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.041s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.769s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[0.769s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:426:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kq_min_[m[K’ was not declared in this scope; did you mean ‘[01m[Kc_min[m[K’?
+[0.769s]   426 |             if (q_out(i) < [01;31m[Kq_min_[m[K(i)) q_out(i) = q_min_(i);
+[0.769s]       |                            [01;31m[K^~~~~~[m[K
+[0.769s]       |                            [32m[Kc_min[m[K
+[0.771s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:427:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kq_max_[m[K’ was not declared in this scope; did you mean ‘[01m[Kc_max[m[K’?
+[0.771s]   427 |             if (q_out(i) > [01;31m[Kq_max_[m[K(i)) q_out(i) = q_max_(i);
+[0.771s]       |                            [01;31m[K^~~~~~[m[K
+[0.771s]       |                            [32m[Kc_max[m[K
+[3.550s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[3.550s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[3.550s] gmake: *** [Makefile:146: all] Error 2
+[3.552s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

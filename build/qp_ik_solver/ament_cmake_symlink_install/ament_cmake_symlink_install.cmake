@@ -310,8 +310,11 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "qp_ik_solver_lib" "ik_demo" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "lib/qp_ik_solver")
+# install("TARGETS" "qp_kdl_ik" "LIBRARY_DESTINATION" "lib")
 include("/home/xinlong/qpik/build/qp_ik_solver/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
+
+# install("TARGETS" "qp_ik_solver_lib" "ik_demo" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "lib/qp_ik_solver")
+include("/home/xinlong/qpik/build/qp_ik_solver/ament_cmake_symlink_install_targets_1_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(DIRECTORY "include/" "DESTINATION" "include")
 ament_cmake_symlink_install_directory("/home/xinlong/qpik/src/qp_ik_solver" DIRECTORY "include/" "DESTINATION" "include")

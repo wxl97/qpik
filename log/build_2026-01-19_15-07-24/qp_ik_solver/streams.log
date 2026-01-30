@@ -1,0 +1,31 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.033s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.041s] [ 42%] Built target qp_ik_solver_lib
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target qp_kdl_ik[0m
+[0.059s] [ 57%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[0.059s] [ 85%] Built target qp_kdl_ik
+[0.664s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[0.664s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:92:29:[m[K [01;31m[Kerror: [m[K‘[01m[Krepeat_times[m[K’ was not declared in this scope
+[0.664s]    92 |         for (int k = 0; k < [01;31m[Krepeat_times[m[K; ++k) {
+[0.664s]       |                             [01;31m[K^~~~~~~~~~~~[m[K
+[0.667s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:124:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolve_times[m[K’ was not declared in this scope
+[0.667s]   124 |     for (size_t i = 0; i < [01;31m[Ksolve_times[m[K.size(); ++i) {
+[0.667s]       |                            [01;31m[K^~~~~~~~~~~[m[K
+[0.669s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:125:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ksuccess_flags[m[K’ was not declared in this scope
+[0.669s]   125 |         if ([01;31m[Ksuccess_flags[m[K[i]) success_count++;
+[0.669s]       |             [01;31m[K^~~~~~~~~~~~~[m[K
+[0.671s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:132:76:[m[K [01;31m[Kerror: [m[K‘[01m[Ktotal_time[m[K’ was not declared in this scope; did you mean ‘[01m[Klocaltime[m[K’?
+[0.671s]   132 |     std::cout << "  Total time: " << std::fixed << std::setprecision(3) << [01;31m[Ktotal_time[m[K << " ms" << std::endl;
+[0.671s]       |                                                                            [01;31m[K^~~~~~~~~~[m[K
+[0.671s]       |                                                                            [32m[Klocaltime[m[K
+[0.674s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:139:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolve_times[m[K’ was not declared in this scope
+[0.674s]   139 |     for (size_t i = 0; i < [01;31m[Ksolve_times[m[K.size(); ++i) {
+[0.674s]       |                            [01;31m[K^~~~~~~~~~~[m[K
+[0.676s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:142:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksuccess_flags[m[K’ was not declared in this scope
+[0.676s]   142 |                   << ([01;31m[Ksuccess_flags[m[K[i] ? "[OK]" : "[FAIL]") << std::endl;
+[0.676s]       |                       [01;31m[K^~~~~~~~~~~~~[m[K
+[0.774s] gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+[0.775s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+[0.775s] gmake: *** [Makefile:146: all] Error 2
+[0.777s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

@@ -1,0 +1,25 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In lambda function:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:404:16:[m[K [01;31m[Kerror: [m[Kinconsistent types ‘[01m[KEigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >[m[K’ and ‘[01m[KEigen::Matrix<double, 3, 1>[m[K’ deduced for lambda return type
+  404 |         return [01;31m[Kv[m[K;
+      |                [01;31m[K^[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:404:16:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KEigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >::CwiseBinaryOp(Eigen::Matrix<double, 3, 1>)[m[K’
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:298[m[K,
+                 from [01m[K/usr/include/kdl/jacobian.hpp:26[m[K,
+                 from [01m[K/usr/include/kdl/jntarray.hpp:26[m[K,
+                 from [01m[K/usr/include/kdl/chainfksolver.hpp:28[m[K,
+                 from [01m[K/usr/include/kdl/chainfksolverpos_recursive.hpp:25[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:5[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:110:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::CwiseBinaryOp(const Lhs&, const Rhs&, const BinaryOp&) [with BinaryOp = Eigen::internal::scalar_product_op<double, double>; LhsType = const Eigen::Matrix<double, 3, 1>; RhsType = const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> >; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Lhs = Eigen::Matrix<double, 3, 1>; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Rhs = Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> >][m[K’
+  110 |     [01;36m[KCwiseBinaryOp[m[K(const Lhs& aLhs, const Rhs& aRhs, const BinaryOp& func = BinaryOp())
+      |     [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:110:5:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:77:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >::CwiseBinaryOp(const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >&)[m[K’
+   77 | class [01;36m[KCwiseBinaryOp[m[K :
+      |       [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:77:7:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KEigen::Matrix<double, 3, 1>[m[K’ to ‘[01m[Kconst Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >&[m[K’
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:77:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >::CwiseBinaryOp(Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >&&)[m[K’
+[01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:77:7:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KEigen::Matrix<double, 3, 1>[m[K’ to ‘[01m[KEigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::Matrix<double, 3, 1>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 3, 1> > >&&[m[K’
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

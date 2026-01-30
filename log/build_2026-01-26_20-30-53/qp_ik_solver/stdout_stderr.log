@@ -1,0 +1,13 @@
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:426:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kq_min_[m[K’ was not declared in this scope; did you mean ‘[01m[Kc_min[m[K’?
+  426 |             if (q_out(i) < [01;31m[Kq_min_[m[K(i)) q_out(i) = q_min_(i);
+      |                            [01;31m[K^~~~~~[m[K
+      |                            [32m[Kc_min[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:427:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kq_max_[m[K’ was not declared in this scope; did you mean ‘[01m[Kc_max[m[K’?
+  427 |             if (q_out(i) > [01;31m[Kq_max_[m[K(i)) q_out(i) = q_max_(i);
+      |                            [01;31m[K^~~~~~[m[K
+      |                            [32m[Kc_max[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

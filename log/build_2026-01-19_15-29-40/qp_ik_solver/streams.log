@@ -1,0 +1,26 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.033s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.044s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.604s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solve(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&)[m[K’:
+[0.604s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:113:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass OsqpEigen::Solver[m[K’ has no member named ‘[01m[KresetSolver[m[K’
+[0.604s]   113 |             osqp_solver_->[01;31m[KresetSolver[m[K();  // 重置内部 warm start
+[0.604s]       |                           [01;31m[K^~~~~~~~~~~[m[K
+[0.660s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[0.660s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:223:9:[m[K [01;31m[Kerror: [m[K‘[01m[KH[m[K’ was not declared in this scope
+[0.660s]   223 |         [01;31m[KH[m[K = H_dense.sparseView();
+[0.660s]       |         [01;31m[K^[m[K
+[0.663s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:224:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kg[m[K’ was not declared in this scope
+[0.663s]   224 |         [01;31m[Kg[m[K = -J.transpose()*W_*err - w_ns_*dq_ref - limit_grad;
+[0.663s]       |         [01;31m[K^[m[K
+[0.691s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:226:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klower[m[K’ was not declared in this scope; did you mean ‘[01m[Ktolower[m[K’?
+[0.691s]   226 |         [01;31m[Klower[m[K.setConstant(-dq_limit_); upper.setConstant(dq_limit_);
+[0.691s]       |         [01;31m[K^~~~~[m[K
+[0.691s]       |         [32m[Ktolower[m[K
+[0.693s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:226:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kupper[m[K’ was not declared in this scope; did you mean ‘[01m[Ktoupper[m[K’?
+[0.693s]   226 |         lower.setConstant(-dq_limit_); [01;31m[Kupper[m[K.setConstant(dq_limit_);
+[0.693s]       |                                        [01;31m[K^~~~~[m[K
+[0.693s]       |                                        [32m[Ktoupper[m[K
+[2.242s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[2.242s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[2.242s] gmake: *** [Makefile:146: all] Error 2
+[2.245s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

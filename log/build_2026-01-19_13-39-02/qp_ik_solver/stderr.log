@@ -1,0 +1,40 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:58:52:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KQpIkSolver::QpIkSolver(KDL::Chain&, KDL::JntArray&, double&)[m[K’
+   58 |     QpIkSolver solver(chain, home_config, max_reach[01;31m[K)[m[K;
+      |                                                    [01;31m[K^[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:13[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:21:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&)[m[K’
+   21 |     [01;36m[KQpIkSolver[m[K(const KDL::Chain& chain,
+      |     [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:21:5:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 3 provided
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:17:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(QpIkSolver&&)[m[K’
+   17 | class [01;36m[KQpIkSolver[m[K {
+      |       [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:17:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/usr/include/pybind11/detail/common.h:253[m[K,
+                 from [01m[K/usr/include/pybind11/pytypes.h:12[m[K,
+                 from [01m[K/usr/include/pybind11/cast.h:13[m[K,
+                 from [01m[K/usr/include/pybind11/attr.h:13[m[K,
+                 from [01m[K/usr/include/pybind11/pybind11.h:13[m[K,
+                 from [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Ktypename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = QpIkSolver; _Args = {KDL::Chain&, KDL::JntArray&, double&}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<QpIkSolver, std::default_delete<QpIkSolver> >][m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:34:52:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:962:30:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KQpIkSolver::QpIkSolver(KDL::Chain&, KDL::JntArray&, double&)[m[K’
+  962 |     { return unique_ptr<_Tp>([01;31m[Knew _Tp(std::forward<_Args>(__args)...)[m[K); }
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:6[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:21:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&)[m[K’
+   21 |     [01;36m[KQpIkSolver[m[K(const KDL::Chain& chain,
+      |     [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:21:5:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 3 provided
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:17:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KQpIkSolver::QpIkSolver(QpIkSolver&&)[m[K’
+   17 | class [01;36m[KQpIkSolver[m[K {
+      |       [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:17:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

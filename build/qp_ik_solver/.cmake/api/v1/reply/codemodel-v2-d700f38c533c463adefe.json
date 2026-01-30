@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f113d56574a269710330.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "qp_ik_solver",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ik_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ik_demo-56037c7e92aef019604c.json",
+					"name" : "ik_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_ik_solver_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_ik_solver_lib-addacda201d548336437.json",
+					"name" : "qp_ik_solver_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_ik_solver_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_ik_solver_uninstall-1543e28a738547d96dad.json",
+					"name" : "qp_ik_solver_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_kdl_ik::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_kdl_ik-6b388cf2d3e3298ea032.json",
+					"name" : "qp_kdl_ik",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a1ce118b717825c93564.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xinlong/qpik/build/qp_ik_solver",
+		"source" : "/home/xinlong/qpik/src/qp_ik_solver"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

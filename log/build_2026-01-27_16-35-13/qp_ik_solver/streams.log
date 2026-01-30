@@ -1,0 +1,15 @@
+[0.006s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.032s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.043s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.761s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:583:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK_QP(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’
+[0.762s]   583 | bool [01;31m[KQpIkSolver[m[K::solveFromSeedServoIK_QP(
+[0.762s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.762s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:583:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kbool QpIkSolver::solveFromSeedServoIK_QP(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’
+[0.762s] In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1[m[K:
+[0.762s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:17:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass QpIkSolver[m[K’ defined here
+[0.762s]    17 | class [01;36m[KQpIkSolver[m[K {
+[0.762s]       |       [01;36m[K^~~~~~~~~~[m[K
+[3.050s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[3.050s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[3.050s] gmake: *** [Makefile:146: all] Error 2
+[3.053s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

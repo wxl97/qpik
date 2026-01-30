@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 42%] Built target qp_ik_solver_lib
+[35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[ 71%] Built target qp_kdl_ik
+[ 85%] [32m[1mLinking CXX executable ik_demo[0m

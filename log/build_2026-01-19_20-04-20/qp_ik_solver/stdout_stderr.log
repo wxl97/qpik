@@ -1,0 +1,41 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In constructor ‘[01m[KQpIkSolver::QpIkSolver(const KDL::Chain&, const KDL::JntArray&, double)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:23:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kdq_prev_[m[K’ was not declared in this scope
+   23 |     [01;31m[Kdq_prev_[m[K.setZero(n);
+      |     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:24:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ky_prev_[m[K’ was not declared in this scope
+   24 |     [01;31m[Ky_prev_[m[K.setZero(n);
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K At global scope:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid QpIkSolver::resetSolver()[m[K’
+   29 | void [01;31m[KQpIkSolver[m[K::resetSolver()
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid QpIkSolver::resetSolver()[m[K’
+In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:1[m[K:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:15:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass QpIkSolver[m[K’ defined here
+   15 | class [01;36m[KQpIkSolver[m[K {
+      |       [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:136:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolver_[m[K’ was not declared in this scope; did you mean ‘[01m[Ksolve[m[K’?
+  136 |     [01;31m[Ksolver_[m[K.settings()->setWarmStart(true);
+      |     [01;31m[K^~~~~~~[m[K
+      |     [32m[Ksolve[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:171:13:[m[K [01;31m[Kerror: [m[K‘[01m[KresetSolver[m[K’ was not declared in this scope
+  171 |             [01;31m[KresetSolver[m[K();
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:182:14:[m[K [01;31m[Kerror: [m[K‘[01m[Ksolver_initialized_[m[K’ was not declared in this scope
+  182 |         if (![01;31m[Ksolver_initialized_[m[K) {
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:192:17:[m[K [01;31m[Kerror: [m[K‘[01m[KresetSolver[m[K’ was not declared in this scope
+  192 |                 [01;31m[KresetSolver[m[K();
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:202:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kdq_prev_[m[K’ was not declared in this scope
+  202 |         solver_.setWarmStart([01;31m[Kdq_prev_[m[K, y_prev_);
+      |                              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:202:40:[m[K [01;31m[Kerror: [m[K‘[01m[Ky_prev_[m[K’ was not declared in this scope
+  202 |         solver_.setWarmStart(dq_prev_, [01;31m[Ky_prev_[m[K);
+      |                                        [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,13 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.036s] [ 42%] Built target qp_ik_solver_lib
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[0.050s] [ 71%] Built target qp_kdl_ik
+[0.051s] [ 85%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m
+[0.592s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[0.592s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/examples/test_qp_ik.cpp:14:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass KDL::JntArray[m[K’ has no member named ‘[01m[KsetZero[m[K’
+[0.592s]    14 |     home_q.[01;31m[KsetZero[m[K();
+[0.592s]       |            [01;31m[K^~~~~~~[m[K
+[0.647s] gmake[2]: *** [CMakeFiles/ik_demo.dir/build.make:76: CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o] Error 1
+[0.647s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ik_demo.dir/all] Error 2
+[0.648s] gmake: *** [Makefile:146: all] Error 2
+[0.650s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

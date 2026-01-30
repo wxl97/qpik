@@ -1,0 +1,23 @@
+[0.006s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.037s] [35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[0.045s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.626s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeed(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[0.626s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:137:24:[m[K [01;31m[Kerror: [m[K‘[01m[Ktol_[m[K’ was not declared in this scope
+[0.627s]   137 |     const double eps = [01;31m[Ktol_[m[K;
+[0.627s]       |                        [01;31m[K^~~~[m[K
+[0.629s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:143:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfk_solver_[m[K’ was not declared in this scope; did you mean ‘[01m[Ksolver_[m[K’?
+[0.629s]   143 |         [01;31m[Kfk_solver_[m[K->JntToCart(q, fk);
+[0.629s]       |         [01;31m[K^~~~~~~~~~[m[K
+[0.629s]       |         [32m[Ksolver_[m[K
+[0.632s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:157:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kjac_solver_[m[K’ was not declared in this scope; did you mean ‘[01m[Ksolver_[m[K’?
+[0.632s]   157 |         [01;31m[Kjac_solver_[m[K->JntToJac(q, jac);
+[0.632s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[0.632s]       |         [32m[Ksolver_[m[K
+[0.702s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:191:56:[m[K [01;31m[Kerror: [m[K‘[01m[KA_[m[K’ was not declared in this scope; did you mean ‘[01m[KW_[m[K’?
+[0.703s]   191 |             solver_.data()->setLinearConstraintsMatrix([01;31m[KA_[m[K);
+[0.703s]       |                                                        [01;31m[K^~[m[K
+[0.703s]       |                                                        [32m[KW_[m[K
+[1.375s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[1.375s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[1.375s] gmake: *** [Makefile:146: all] Error 2
+[1.378s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

@@ -1,0 +1,7 @@
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:[m[K In function ‘[01m[Kvoid pybind11_init_qp_kdl_ik(pybind11::module_&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/python_bindings/pybind_ik.cpp:25:30:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K)[m[K’ token
+   25 |                              [01;31m[K)[m[K {
+      |                              [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/qp_kdl_ik.dir/build.make:76: CMakeFiles/qp_kdl_ik.dir/python_bindings/pybind_ik.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/qp_kdl_ik.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

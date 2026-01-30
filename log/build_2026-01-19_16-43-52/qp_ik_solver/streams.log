@@ -1,0 +1,125 @@
+[0.007s] Invoking command in '/home/xinlong/qpik/build/qp_ik_solver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32
+[0.039s] [ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[0.135s] In file included from [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:2[m[K:
+[0.135s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:1:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.135s]     1 | bool [01;31m[KQpIkSolver[m[K::solveFromSeed(const KDL::JntArray& q_seed,
+[0.135s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.135s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:1:38:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.135s]     1 | bool QpIkSolver::solveFromSeed(const [01;31m[KKDL[m[K::JntArray& q_seed,
+[0.135s]       |                                      [01;31m[K^~~[m[K
+[0.135s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:1:51:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.135s]     1 | bool QpIkSolver::solveFromSeed(const KDL::JntArray[01;31m[K&[m[K q_seed,
+[0.135s]       |                                                   [01;31m[K^[m[K
+[0.135s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:1:51:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.135s]     1 | bool QpIkSolver::solveFromSeed[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K q_seed,
+[0.135s]       |                               [34m[K~[m[K                   [01;31m[K^[m[K
+[0.135s]       |                                                   [32m[K)[m[K
+[0.135s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/include/qp_ik_solver.h:1:53:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kq_seed[m[K’
+[0.136s]     1 | bool QpIkSolver::solveFromSeed(const KDL::JntArray& [01;31m[Kq_seed[m[K,
+[0.136s]       |                                                     [01;31m[K^~~~~~[m[K
+[0.555s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:11:1:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ does not name a type
+[0.555s]    11 | [01;31m[KQpIkSolver[m[K::QpIkSolver(const KDL::Chain& chain,
+[0.555s]       | [01;31m[K^~~~~~~~~~[m[K
+[0.555s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.555s]    29 | void [01;31m[KQpIkSolver[m[K::setJointLimits(const KDL::JntArray& min_q,
+[0.555s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.555s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:39:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.556s]    29 | void QpIkSolver::setJointLimits(const [01;31m[KKDL[m[K::JntArray& min_q,
+[0.556s]       |                                       [01;31m[K^~~[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:52:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.556s]    29 | void QpIkSolver::setJointLimits(const KDL::JntArray[01;31m[K&[m[K min_q,
+[0.556s]       |                                                    [01;31m[K^[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.556s]    29 | void QpIkSolver::setJointLimits[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K min_q,
+[0.556s]       |                                [34m[K~[m[K                   [01;31m[K^[m[K
+[0.556s]       |                                                    [32m[K)[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:29:54:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kmin_q[m[K’
+[0.556s]    29 | void QpIkSolver::setJointLimits(const KDL::JntArray& [01;31m[Kmin_q[m[K,
+[0.556s]       |                                                      [01;31m[K^~~~~[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:41:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.556s]    41 | bool [01;31m[KQpIkSolver[m[K::isTargetReachable(const KDL::Frame& target) const {
+[0.556s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:41:42:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.556s]    41 | bool QpIkSolver::isTargetReachable(const [01;31m[KKDL[m[K::Frame& target) const {
+[0.556s]       |                                          [01;31m[K^~~[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:41:52:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.556s]    41 | bool QpIkSolver::isTargetReachable(const KDL::Frame[01;31m[K&[m[K target) const {
+[0.556s]       |                                                    [01;31m[K^[m[K
+[0.556s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:41:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.557s]    41 | bool QpIkSolver::isTargetReachable[34m[K([m[Kconst KDL::Frame[01;31m[K&[m[K target) const {
+[0.557s]       |                                   [34m[K~[m[K                [01;31m[K^[m[K
+[0.557s]       |                                                    [32m[K)[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:41:54:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Ktarget[m[K’
+[0.557s]    41 | bool QpIkSolver::isTargetReachable(const KDL::Frame& [01;31m[Ktarget[m[K) const {
+[0.557s]       |                                                      [01;31m[K^~~~~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:49:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.557s]    49 | void [01;31m[KQpIkSolver[m[K::computeError(const KDL::Frame& cur,
+[0.557s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:49:37:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.557s]    49 | void QpIkSolver::computeError(const [01;31m[KKDL[m[K::Frame& cur,
+[0.557s]       |                                     [01;31m[K^~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:49:47:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.557s]    49 | void QpIkSolver::computeError(const KDL::Frame[01;31m[K&[m[K cur,
+[0.557s]       |                                               [01;31m[K^[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:49:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.557s]    49 | void QpIkSolver::computeError[34m[K([m[Kconst KDL::Frame[01;31m[K&[m[K cur,
+[0.557s]       |                              [34m[K~[m[K                [01;31m[K^[m[K
+[0.557s]       |                                               [32m[K)[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:49:49:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kcur[m[K’
+[0.557s]    49 | void QpIkSolver::computeError(const KDL::Frame& [01;31m[Kcur[m[K,
+[0.557s]       |                                                 [01;31m[K^~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:71:1:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.557s]    71 | [01;31m[KKDL[m[K::JntArray QpIkSolver::generateRandomNearby(const KDL::JntArray& q,
+[0.557s]       | [01;31m[K^~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:86:8:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.557s]    86 | double [01;31m[KQpIkSolver[m[K::evaluateError(const KDL::JntArray& q,
+[0.557s]       |        [01;31m[K^~~~~~~~~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:86:40:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.557s]    86 | double QpIkSolver::evaluateError(const [01;31m[KKDL[m[K::JntArray& q,
+[0.557s]       |                                        [01;31m[K^~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:86:53:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.557s]    86 | double QpIkSolver::evaluateError(const KDL::JntArray[01;31m[K&[m[K q,
+[0.557s]       |                                                     [01;31m[K^[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:86:53:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.557s]    86 | double QpIkSolver::evaluateError[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K q,
+[0.557s]       |                                 [34m[K~[m[K                   [01;31m[K^[m[K
+[0.557s]       |                                                     [32m[K)[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:86:55:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kq[m[K’
+[0.557s]    86 | double QpIkSolver::evaluateError(const KDL::JntArray& [01;31m[Kq[m[K,
+[0.557s]       |                                                       [01;31m[K^[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:96:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.557s]    96 | bool [01;31m[KQpIkSolver[m[K::solve(const KDL::JntArray& q_init,
+[0.557s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.557s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:96:30:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.558s]    96 | bool QpIkSolver::solve(const [01;31m[KKDL[m[K::JntArray& q_init,
+[0.558s]       |                              [01;31m[K^~~[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:96:43:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.558s]    96 | bool QpIkSolver::solve(const KDL::JntArray[01;31m[K&[m[K q_init,
+[0.558s]       |                                           [01;31m[K^[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:96:43:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.558s]    96 | bool QpIkSolver::solve[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K q_init,
+[0.558s]       |                       [34m[K~[m[K                   [01;31m[K^[m[K
+[0.558s]       |                                           [32m[K)[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:96:45:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kq_init[m[K’
+[0.558s]    96 | bool QpIkSolver::solve(const KDL::JntArray& [01;31m[Kq_init[m[K,
+[0.558s]       |                                             [01;31m[K^~~~~~[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:126:6:[m[K [01;31m[Kerror: [m[K‘[01m[KQpIkSolver[m[K’ has not been declared
+[0.558s]   126 | bool [01;31m[KQpIkSolver[m[K::solveFromSeed(const KDL::JntArray& q_seed,
+[0.558s]       |      [01;31m[K^~~~~~~~~~[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:126:38:[m[K [01;31m[Kerror: [m[K‘[01m[KKDL[m[K’ does not name a type
+[0.558s]   126 | bool QpIkSolver::solveFromSeed(const [01;31m[KKDL[m[K::JntArray& q_seed,
+[0.558s]       |                                      [01;31m[K^~~[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:126:51:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[0.558s]   126 | bool QpIkSolver::solveFromSeed(const KDL::JntArray[01;31m[K&[m[K q_seed,
+[0.558s]       |                                                   [01;31m[K^[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:126:51:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[0.558s]   126 | bool QpIkSolver::solveFromSeed[34m[K([m[Kconst KDL::JntArray[01;31m[K&[m[K q_seed,
+[0.558s]       |                               [34m[K~[m[K                   [01;31m[K^[m[K
+[0.558s]       |                                                   [32m[K)[m[K
+[0.558s] [01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:126:53:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kq_seed[m[K’
+[0.558s]   126 | bool QpIkSolver::solveFromSeed(const KDL::JntArray& [01;31m[Kq_seed[m[K,
+[0.558s]       |                                                     [01;31m[K^~~~~~[m[K
+[0.601s] gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+[0.601s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+[0.602s] gmake: *** [Makefile:146: all] Error 2
+[0.604s] Invoked command in '/home/xinlong/qpik/build/qp_ik_solver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xinlong/qpik/build/qp_ik_solver -- -j32 -l32

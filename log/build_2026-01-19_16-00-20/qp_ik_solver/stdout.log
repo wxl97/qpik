@@ -1,0 +1,4 @@
+[ 42%] Built target qp_ik_solver_lib
+[35m[1mConsolidate compiler generated dependencies of target ik_demo[0m
+[ 71%] Built target qp_kdl_ik
+[ 85%] [32mBuilding CXX object CMakeFiles/ik_demo.dir/examples/test_qp_ik.cpp.o[0m

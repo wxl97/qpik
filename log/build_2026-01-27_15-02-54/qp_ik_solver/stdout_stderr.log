@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target qp_ik_solver_lib[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o[0m
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:[m[K In member function ‘[01m[Kbool QpIkSolver::solveFromSeedOSQP(const KDL::JntArray&, const KDL::Frame&, KDL::JntArray&, double&)[m[K’:
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:293:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kuse_manipulability_[m[K’ was not declared in this scope; did you mean ‘[01m[KcomputeManipulability[m[K’?
+  293 |         if ([01;31m[Kuse_manipulability_[m[K) {
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |             [32m[KcomputeManipulability[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:294:59:[m[K [01;31m[Kerror: [m[K‘[01m[Keps_manip_[m[K’ was not declared in this scope
+  294 |             grad_manip = computeManipulabilityGradient(q, [01;31m[Keps_manip_[m[K);
+      |                                                           [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/xinlong/qpik/src/qp_ik_solver/src/qp_ik_solver.cpp:308:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kw_manip_[m[K’ was not declared in this scope
+  308 |             - [01;31m[Kw_manip_[m[K * grad_manip;  // maximize manipulability
+      |               [01;31m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/qp_ik_solver_lib.dir/build.make:90: CMakeFiles/qp_ik_solver_lib.dir/src/qp_ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/qp_ik_solver_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
